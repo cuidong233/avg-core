@@ -7,15 +7,15 @@
 > The project is in Alpha stage, not recommended for large projects, but may be enough for a shorter one.
 > Welcome to discuss any related topics, but non-functional Pull Request will not be accepted for the time being. (e.g. fix a wrong spelling in code, but except for fixes or updates for documents.)
 
-AVG.js is an open source web-game framework, aiming to be a new generation of AVG development framework. Also, we take some similar types of games into account, such as puzzles, renai simulation, kancolle-like, TCG/CCG etc. We hope that every player will be able to enjoy a game anytime and anywhere through the Internet, hope that each game maker can experience a easier game development.
+AVG.js is an open source web-game framework, aiming to be a new generation of AVG development framework. Also, we take some similar types of games into account, such as puzzles, renai simulation, kancolle-like, TCG/CCG etc. We hope that every player will be able to enjoy a game anytime and anywhere through the Internet, and that each game maker can experience an easier game development process.
 
 All the news will be released in our [Gitter](https://gitter.im/AVG-js), where you can also discuss more topics with us!
 
 ## Why choose AVG.js
 
-AVG.js is a feature-rich game development framework that allows you build your game quickly and easily. By using different off-the-shelf or customized **components** and **plugins**, you can make different types of games, such as the simplest visual novels, card collection with animations, and even puzzle or action games with a lot of interactions.
+AVG.js is a feature-rich game development framework that allows you to build your game quickly and easily. By using different off-the-shelf or customized **components** and **plugins**, you can make different types of games, such as the simplest visual novels, card collection with animations, and even puzzle or action games with a lot of interactions.
 
-AVG.js is based on the fastest graphic rendering library [Pixi.js](https://github.com/pixijs/pixi.js), support more than 90% modern browsers with smoothly fps and low heat on mobile devices.
+AVG.js is based on the fastest graphic rendering library [Pixi.js](https://github.com/pixijs/pixi.js), supporting more than 90% modern browsers with smooth fps and low heat on mobile devices.
 
 AVG.js uses [React](https://facebook.github.io/react/) as the basis of its componentization, frees game makers from heavy UI development.
 
@@ -85,7 +85,6 @@ Or donate to Alipay or Paypal (Please attach your name)
 If not otherwise stated  
 All the source code of this project is distributed under [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0.html).  
 All the documentation of this project is distributed under [CC-BY-NC-SA 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/).
-
 
 
 
